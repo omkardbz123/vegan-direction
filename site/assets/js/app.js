@@ -448,7 +448,7 @@
       '<div class="grid g3">' + w.reasons.map(function (r) { return '<div class="reason"><span class="ric">' + IC(r.icon) + "</span><h3>" + esc(tx(r.t)) + "</h3><p>" + esc(tx(r.d)) + "</p></div>"; }).join("") + "</div>" +
       '<h2 style="margin-top:28px">' + esc(t("campaigns")) + '</h2><div class="grid g2">' + VD.campaigns.map(function (c) {
         var cp = VD.campaignPhoto[c.id];
-        return '<section class="box camp" style="margin:0 8px 16px">' + (cp ? '<div class="camp-img">' + bgImg(cp, 800) + "</div>" : "") + '<h3 style="display:flex;align-items:center"><span style="width:28px;height:28px;margin-right:8px;color:#A84A26">' + IC(c.icon) + "</span>" + esc(tx(c.title)) + "</h3><p>" + esc(tx(c.text)) + "</p>" +
+        return '<section class="box camp" style="margin:0 8px 16px">' + (cp ? '<div class="camp-img">' + bgImg(cp, 800) + "</div>" : "") + '<h3 style="display:flex;align-items:center"><span style="width:28px;height:28px;margin-right:8px;color:#B0148F">' + IC(c.icon) + "</span>" + esc(tx(c.title)) + "</h3><p>" + esc(tx(c.text)) + "</p>" +
           (c.cat ? '<a class="btn btn-primary" href="' + href("category", { cat: c.cat }) + '">' + esc(t("find_alt")) + " →</a>" : ext(VD.instagram, t("follow"), "btn btn-primary", "instagram")) + "</section>";
       }).join("") + "</div>" +
       '<div style="margin-top:12px">' + instaBlock() + "</div><div style=\"margin-top:24px\">" + joinBlock() + "</div></div>";
@@ -640,7 +640,7 @@
     var gds = ql ? VD.guides.filter(function (g) { return hit([g.title.en, g.title[lang], g.intro.en, g.intro[lang]]); }) : [];
     var total = prods.length + brs.length + gds.length;
     var html = '<div class="wrap">' + crumbs([{ label: t("search_title") }]) + '<div class="phead"><h1>' + esc(q ? t("results_for", { q: q }) : t("top_title")) + "</h1>" + searchForm("sq", q) + "</div>";
-    if (!total) html += '<div class="empty"><p><b>' + esc(t("no_results", { q: q })) + "</b></p><p>" + esc(t("try_words")) + '</p><p class="hint">' + VD.popular.map(function (w) { return '<a href="' + href("search", { q: w }) + '" style="background:#FFF1C7">' + esc(w) + "</a>"; }).join("") + "</p></div>";
+    if (!total) html += '<div class="empty"><p><b>' + esc(t("no_results", { q: q })) + "</b></p><p>" + esc(t("try_words")) + '</p><p class="hint">' + VD.popular.map(function (w) { return '<a href="' + href("search", { q: w }) + '" style="background:#F7FFC7">' + esc(w) + "</a>"; }).join("") + "</p></div>";
     if (prods.length) html += "<h2>" + esc(t("products")) + " (" + prods.length + ')</h2><div class="grid g4">' + prods.map(productCard).join("") + "</div>";
     if (brs.length) html += '<h2 style="margin-top:20px">' + esc(t("brands")) + " (" + brs.length + ')</h2><div class="grid g3">' + brs.map(brandCard).join("") + "</div>";
     if (gds.length) html += '<h2 style="margin-top:20px">' + esc(t("guides")) + " (" + gds.length + ')</h2><div class="grid g4">' + gds.map(guideCard).join("") + "</div>";
@@ -648,10 +648,16 @@
     return { title: t("search_title") + " | Vegan Direction India", html: html };
   };
 
+  function valuesBlock(v) {
+    return '<section class="values" aria-labelledby="values-h"><h2 id="values-h"><img src="assets/img/logo.png" alt="" width="44" height="44">' + esc(tx(v.title)) + "</h2><p>" + esc(tx(v.intro)) + "</p>" +
+      '<ul class="vlist">' + v.items.map(function (it) { return '<li><span class="vic">' + IC(it.icon) + "</span><span><b>" + esc(tx(it.t)) + "</b>" + esc(tx(it.d)) + "</span></li>"; }).join("") + "</ul>" +
+      '<p class="vclose">' + esc(tx(v.close)) + "</p></section>";
+  }
   pages.about = function () {
     var body = tx(VD.pages.about.body);
     var html = '<div class="wrap">' + crumbs([{ label: t("nav_about") }]) + '<article class="article">' + transNote() + "<h1>" + esc(t("about_title")) + "</h1>" +
       body.map(function (p, i) { return "<p" + (i === 0 ? ' class="lead"' : "") + ">" + esc(p) + "</p>"; }).join("") +
+      valuesBlock(VD.pages.about.values) +
       '<div class="about-photos">' + ["recipes", "food", "dairy"].map(function (k) { return '<div class="ap t-food">' + bgImg(k, 600) + "</div>"; }).join("") + "</div>" +
       '<h2>' + esc(t("photo_credits")) + '</h2><p class="credits">' + esc(t("photo_note")) + " " + Object.keys(VD.photos).map(function (k) { return VD.photos[k][1]; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ") + ".</p></article>" +
       '<div style="margin-top:24px">' + instaBlock() + "</div></div>";

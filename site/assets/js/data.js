@@ -228,6 +228,24 @@ VD.pages = {
     ]
   },
   about: {
+  values: {
+    title: { en: "What the flamingo stands for", hi: "फ्लेमिंगो किस बात का प्रतीक है", mr: "फ्लेमिंगो कशाचे प्रतीक आहे" },
+    intro: {
+      en: "Our logo is a flamingo. Flamingos live and move together in large flocks, stand calmly in open water, and each one stands out with its own bright colour. For us the flamingo is a reminder of the values behind everything we do.",
+      hi: "हमारा लोगो एक फ्लेमिंगो है। फ्लेमिंगो बड़े झुंडों में साथ रहते और चलते हैं, खुले पानी में शांति से खड़े रहते हैं, और हर एक अपने चमकीले रंग से अलग दिखता है। हमारे लिए फ्लेमिंगो उन मूल्यों की याद है जिन पर हमारा हर काम टिका है।",
+      mr: "आमचा लोगो फ्लेमिंगो आहे. फ्लेमिंगो मोठ्या थव्यांमध्ये एकत्र राहतात आणि फिरतात, मोकळ्या पाण्यात शांतपणे उभे राहतात, आणि प्रत्येकजण आपल्या तेजस्वी रंगाने वेगळा दिसतो. आमच्यासाठी फ्लेमिंगो त्या मूल्यांची आठवण आहे ज्यांवर आमचे प्रत्येक काम उभे आहे." },
+    items: [
+      { icon: "heart", t: { en: "Compassion", hi: "करुणा", mr: "करुणा" }, d: { en: "Kindness, empathy and respect towards all living beings.", hi: "सभी जीवों के प्रति दया, सहानुभूति और सम्मान।", mr: "सर्व सजीवांप्रती दया, सहानुभूती आणि आदर." } },
+      { icon: "hand", t: { en: "Ahimsa", hi: "अहिंसा", mr: "अहिंसा" }, d: { en: "A life free from violence, in what we eat, wear and use.", hi: "हिंसा से मुक्त जीवन, जो हम खाते, पहनते और इस्तेमाल करते हैं उसमें भी।", mr: "हिंसामुक्त जीवन, आपण जे खातो, घालतो आणि वापरतो त्यातही." } },
+      { icon: "scale", t: { en: "Equality", hi: "समानता", mr: "समानता" }, d: { en: "Every living being matters and deserves respect.", hi: "हर जीव मायने रखता है और सम्मान का हक़दार है।", mr: "प्रत्येक सजीव महत्त्वाचा आहे आणि आदरास पात्र आहे." } },
+      { icon: "bird", t: { en: "Freedom", hi: "स्वतंत्रता", mr: "स्वातंत्र्य" }, d: { en: "Every animal deserves to live naturally, without exploitation.", hi: "हर जानवर को बिना शोषण के, प्राकृतिक रूप से जीने का हक़ है।", mr: "प्रत्येक प्राण्याला शोषणाशिवाय, नैसर्गिकपणे जगण्याचा हक्क आहे." } },
+      { icon: "globe", t: { en: "Coexistence", hi: "सह-अस्तित्व", mr: "सहअस्तित्व" }, d: { en: "Humans, animals and nature sharing the world in peace.", hi: "इंसान, जानवर और प्रकृति, सब शांति से एक दुनिया में।", mr: "माणसे, प्राणी आणि निसर्ग, सर्व शांतपणे एकाच जगात." } },
+      { icon: "users", t: { en: "Unity", hi: "एकता", mr: "एकता" }, d: { en: "Like a flock, we are stronger together. We stand side by side for animal rights.", hi: "झुंड की तरह, हम साथ में ज़्यादा मज़बूत हैं। हम पशु अधिकारों के लिए साथ खड़े हैं।", mr: "थव्याप्रमाणे, आपण एकत्र अधिक बलवान आहोत. आपण प्राण्यांच्या हक्कांसाठी एकत्र उभे आहोत." } },
+      { icon: "balance", t: { en: "Harmony", hi: "सामंजस्य", mr: "सुसंवाद" }, d: { en: "Calm, balanced living in step with the natural world.", hi: "प्रकृति के साथ तालमेल में शांत और संतुलित जीवन।", mr: "निसर्गाशी सुसंगत असे शांत आणि संतुलित जीवन." } },
+      { icon: "star", t: { en: "Individuality", hi: "अपनी पहचान", mr: "स्वतःची ओळख" }, d: { en: "Be proud to stand out. Choosing kindness is something to wear with confidence.", hi: "अलग दिखने पर गर्व करें। करुणा चुनना आत्मविश्वास की बात है।", mr: "वेगळे दिसण्याचा अभिमान बाळगा. करुणा निवडणे ही आत्मविश्वासाची गोष्ट आहे." } }
+    ],
+    close: { en: "Every product, guide and campaign on this site comes back to these values.", hi: "इस साइट का हर उत्पाद, गाइड और अभियान इन्हीं मूल्यों से जुड़ा है।", mr: "या साइटवरील प्रत्येक उत्पादन, मार्गदर्शक आणि मोहीम याच मूल्यांशी जोडलेली आहे." }
+  },
     body: { en: [
       "Vegan Direction India is a community organisation that promotes veganism and conscious living. We believe animal rights are human rights, and that kindness is part of India's roots.",
       "This site helps people find vegan products made or sold in India. For each product we show what the brand says, any doubts we found, and where to buy it.",
