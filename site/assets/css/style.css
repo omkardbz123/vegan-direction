@@ -468,3 +468,17 @@ svg{max-width:100%}
 .hdr{border-bottom:3px solid #E4FF1A}
 .nav a.on{background:#0B0B0B;color:#E4FF1A}
 .insta{border:2px solid #E4FF1A}
+
+/* About: flamingo values */
+.values{margin:28px 0 8px;padding:22px 20px;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:var(--radius)}
+.values h2{display:flex;align-items:center;margin:0 0 8px}
+.values h2 img{width:44px;height:44px;border-radius:50%;margin-right:12px;flex-shrink:0}
+.values>p{color:var(--ink-2)}
+.vlist{list-style:none;padding:0 !important;margin:16px 0 4px;display:flex;flex-wrap:wrap}
+.vlist li{display:flex;align-items:flex-start;width:100%;margin:0 0 14px !important}
+.vlist .vic{display:flex;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;background:#F7FFC7;color:#4A5400;margin-right:12px;flex-shrink:0}
+.vlist .vic svg{width:24px;height:24px}
+.vlist b{display:block;font-family:var(--font-head);font-size:1.05rem;color:var(--ink)}
+.vlist li span:last-child{color:var(--ink-2);font-size:.95rem}
+.vclose{margin:6px 0 0;font-weight:700;color:var(--terra)}
+@media (min-width:600px){.vlist li{width:calc(50% - 10px)}.vlist li:nth-child(odd){margin-right:20px !important}}

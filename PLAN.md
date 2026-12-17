@@ -37,7 +37,7 @@ This is a **demo** to show the client. Prices are approximate, and reviews and r
 | Guide | guide.html?id=... | One guide article with a header photo |
 | Why vegan | why-vegan.html | Ahimsa message, reasons, campaign boxes with photos (dairy, leather and fur, animal rides, animal testing) |
 | Search | search.html?q=... | Searches products, brands and guides in English and the chosen language |
-| About | about.html | About the client, photo strip, photo credits |
+| About | about.html | About the client, "What the flamingo stands for" values (Compassion, Ahimsa, Equality, Freedom, Coexistence, Unity, Harmony, Individuality), photo strip, photo credits |
 | Suggest a brand | suggest.html | Form to suggest a brand (demo only, nothing is sent) |
 | Near me (map) | map.html?city=pune | Live map of vegan restaurants, cafes and local vegan communities. "Use my location" shows the nearest places with distance; the search box finds any area in India. Filters for city and type are kept in the link. |
 | Not found | 404.html | Friendly "page not found" |

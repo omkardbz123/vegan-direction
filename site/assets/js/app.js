@@ -648,10 +648,16 @@
     return { title: t("search_title") + " | Vegan Direction India", html: html };
   };
 
+  function valuesBlock(v) {
+    return '<section class="values" aria-labelledby="values-h"><h2 id="values-h"><img src="assets/img/logo.png" alt="" width="44" height="44">' + esc(tx(v.title)) + "</h2><p>" + esc(tx(v.intro)) + "</p>" +
+      '<ul class="vlist">' + v.items.map(function (it) { return '<li><span class="vic">' + IC(it.icon) + "</span><span><b>" + esc(tx(it.t)) + "</b>" + esc(tx(it.d)) + "</span></li>"; }).join("") + "</ul>" +
+      '<p class="vclose">' + esc(tx(v.close)) + "</p></section>";
+  }
   pages.about = function () {
     var body = tx(VD.pages.about.body);
     var html = '<div class="wrap">' + crumbs([{ label: t("nav_about") }]) + '<article class="article">' + transNote() + "<h1>" + esc(t("about_title")) + "</h1>" +
       body.map(function (p, i) { return "<p" + (i === 0 ? ' class="lead"' : "") + ">" + esc(p) + "</p>"; }).join("") +
+      valuesBlock(VD.pages.about.values) +
       '<div class="about-photos">' + ["recipes", "food", "dairy"].map(function (k) { return '<div class="ap t-food">' + bgImg(k, 600) + "</div>"; }).join("") + "</div>" +
       '<h2>' + esc(t("photo_credits")) + '</h2><p class="credits">' + esc(t("photo_note")) + " " + Object.keys(VD.photos).map(function (k) { return VD.photos[k][1]; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(", ") + ".</p></article>" +
       '<div style="margin-top:24px">' + instaBlock() + "</div></div>";
