@@ -448,7 +448,7 @@
       '<div class="grid g3">' + w.reasons.map(function (r) { return '<div class="reason"><span class="ric">' + IC(r.icon) + "</span><h3>" + esc(tx(r.t)) + "</h3><p>" + esc(tx(r.d)) + "</p></div>"; }).join("") + "</div>" +
       '<h2 style="margin-top:28px">' + esc(t("campaigns")) + '</h2><div class="grid g2">' + VD.campaigns.map(function (c) {
         var cp = VD.campaignPhoto[c.id];
-        return '<section class="box camp" style="margin:0 8px 16px">' + (cp ? '<div class="camp-img">' + bgImg(cp, 800) + "</div>" : "") + '<h3 style="display:flex;align-items:center"><span style="width:28px;height:28px;margin-right:8px;color:#A84A26">' + IC(c.icon) + "</span>" + esc(tx(c.title)) + "</h3><p>" + esc(tx(c.text)) + "</p>" +
+        return '<section class="box camp" style="margin:0 8px 16px">' + (cp ? '<div class="camp-img">' + bgImg(cp, 800) + "</div>" : "") + '<h3 style="display:flex;align-items:center"><span style="width:28px;height:28px;margin-right:8px;color:#B0148F">' + IC(c.icon) + "</span>" + esc(tx(c.title)) + "</h3><p>" + esc(tx(c.text)) + "</p>" +
           (c.cat ? '<a class="btn btn-primary" href="' + href("category", { cat: c.cat }) + '">' + esc(t("find_alt")) + " →</a>" : ext(VD.instagram, t("follow"), "btn btn-primary", "instagram")) + "</section>";
       }).join("") + "</div>" +
       '<div style="margin-top:12px">' + instaBlock() + "</div><div style=\"margin-top:24px\">" + joinBlock() + "</div></div>";
@@ -640,7 +640,7 @@
     var gds = ql ? VD.guides.filter(function (g) { return hit([g.title.en, g.title[lang], g.intro.en, g.intro[lang]]); }) : [];
     var total = prods.length + brs.length + gds.length;
     var html = '<div class="wrap">' + crumbs([{ label: t("search_title") }]) + '<div class="phead"><h1>' + esc(q ? t("results_for", { q: q }) : t("top_title")) + "</h1>" + searchForm("sq", q) + "</div>";
-    if (!total) html += '<div class="empty"><p><b>' + esc(t("no_results", { q: q })) + "</b></p><p>" + esc(t("try_words")) + '</p><p class="hint">' + VD.popular.map(function (w) { return '<a href="' + href("search", { q: w }) + '" style="background:#FFF1C7">' + esc(w) + "</a>"; }).join("") + "</p></div>";
+    if (!total) html += '<div class="empty"><p><b>' + esc(t("no_results", { q: q })) + "</b></p><p>" + esc(t("try_words")) + '</p><p class="hint">' + VD.popular.map(function (w) { return '<a href="' + href("search", { q: w }) + '" style="background:#F7FFC7">' + esc(w) + "</a>"; }).join("") + "</p></div>";
     if (prods.length) html += "<h2>" + esc(t("products")) + " (" + prods.length + ')</h2><div class="grid g4">' + prods.map(productCard).join("") + "</div>";
     if (brs.length) html += '<h2 style="margin-top:20px">' + esc(t("brands")) + " (" + brs.length + ')</h2><div class="grid g3">' + brs.map(brandCard).join("") + "</div>";
     if (gds.length) html += '<h2 style="margin-top:20px">' + esc(t("guides")) + " (" + gds.length + ')</h2><div class="grid g4">' + gds.map(guideCard).join("") + "</div>";

@@ -18,8 +18,8 @@ This is a **demo** to show the client. Prices are approximate, and reviews and r
 
 ## 3. Look and feel
 
-- **Theme:** "Earthy Desi", adapted to the client's flamingo-yellow brand.
-- **Colours:** flamingo yellow #FFC827 (main), ink #1F1B16, cream #FFF9EE, terracotta #A84A26, leaf green #2F6B3A.
+- **Theme:** "Neon Pulse" (neon yellow), chosen by Omkar on 17 Dec 2026. It replaced the earlier "Earthy Desi" theme.
+- **Colours:** neon yellow #E4FF1A (main), jet black #0B0B0B (text, hero and footer), off-white #FAFAF4 (page background), electric magenta #B0148F (links and accents), green #13763A (vegan badges). All text meets WCAG AA contrast.
 - **Logo:** the yellow flamingo logo from their Instagram.
 - **Fonts:** Google Noto fonts, loaded for each language's script.
 - **Tone:** calm and helpful in the directory; a stronger activist voice on the "Why vegan" campaign page.
@@ -71,7 +71,7 @@ Every page has the same header (logo, menu, language dropdown) and footer (links
 - **Map:** OpenStreetMap through Leaflet. It is free and needs no Google API key, account or billing. It works on phones, tablets and PCs.
 - **Live location:** when the map opens, it asks for the visitor's location and shows a blue "You are here" dot. It then lists places within 60 km, nearest first, with distance in km. If the visitor says no, the map shows Pune. The locate button on the map and the "Use my location" button do the same again. A shared link with a city (for example ?city=delhi) opens that city instead. This works on localhost and on the hosted https site.
 - **Search:** type a place or area name (for example "Koregaon Park" or "Vasant Vihar"). It matches our places first, then any area in India through OpenStreetMap search.
-- **Pin colours:** green means a 100% vegan menu, yellow means clear vegan options, and terracotta means a community or group.
+- **Pin colours:** green means a 100% vegan menu, yellow means clear vegan options, and magenta means a community or group.
 - **Each place shows:** name, badge, address, hours, a short description in English, Hindi and Marathi, and buttons for Directions (opens Google Maps), Call, WhatsApp group, Instagram or website.
 - **Pins marked ≈** show the area, not the exact door. Directions always search the full name and address, so they still lead to the right place.
 - **Data file:** `site/assets/js/places.js`. To add a place, copy one entry and change the details. Coordinates can be copied from Google Maps by right-clicking the spot.
